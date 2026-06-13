@@ -1,0 +1,4 @@
+interface:
+  display_name: "自制图片工作室"
+  short_description: "批量多尺寸图片生成 + 风格学习"
+  default_prompt: "Use $zizhitupian-studio to batch-generate multi-size social images with style learning."

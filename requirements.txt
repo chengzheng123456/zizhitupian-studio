@@ -1,0 +1,2 @@
+# zizhitupian-studio: standard library only, no external dependencies required.
+# Python 3.9+

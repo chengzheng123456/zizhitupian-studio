@@ -1,0 +1,1 @@
+{"default_sizes":["1080x1440","1680x720","1080x1080"],"size_labels":{"1080x1440":"3:4 小红书竖版","1680x720":"21:9 公众号头图","1080x1080":"1:1 分享卡"},"api":{"endpoint":"https://apihub.agnes-ai.com/v1/images/generations","model":"agnes-image-2.1-flash","timeout":180},"output_root":"outputs","report_days":7}
